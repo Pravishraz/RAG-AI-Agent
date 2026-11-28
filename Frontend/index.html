@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BugSlayer AI — RAG Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo">✦</span><div><h1>BugSlayer AI</h1><p>RAG Knowledge Assistant</p></div></div>
+      <section class="upload-card">
+        <h2>Knowledge base</h2>
+        <p>Upload PDFs, TXT, or DOCX files. Ask questions using their content.</p>
+        <label class="file-label" for="files">＋ Choose documents</label>
+        <input id="files" type="file" accept=".pdf,.txt,.docx" multiple hidden>
+        <button id="uploadBtn" class="primary" disabled>Upload & index</button>
+        <p id="uploadStatus" class="status">No files selected.</p>
+      </section>
+      <section class="docs-card">
+        <div class="section-heading"><h2>Indexed documents</h2><button id="clearDocs" class="text-button">Clear all</button></div>
+        <ul id="docList"><li class="muted">Loading…</li></ul>
+      </section>
+      <div class="sidebar-note">Your files are processed by this local server. Keep your API key private.</div>
+    </aside>
+
+    <section class="chat-panel">
+      <header class="topbar"><div><span class="online-dot"></span> AI assistant <small id="mode">General chat · upload docs to enable RAG</small></div><button id="newChat" class="text-button">New chat</button></header>
+      <div id="messages" class="messages">
+        <div class="welcome">
+          <div class="welcome-icon">✦</div>
+          <h2>Ask your knowledge base</h2>
+          <p>Upload documents on the left, then ask questions about them. You can also chat generally without uploading files.</p>
+          <div class="suggestions"><button>Summarize my uploaded documents</button><button>What topics do these files cover?</button><button>Explain RAG in simple words</button></div>
+        </div>
+      </div>
+      <form id="chatForm" class="composer">
+        <textarea id="question" rows="1" placeholder="Ask BugSlayer AI anything…" required></textarea>
+        <button id="sendBtn" type="submit" aria-label="Send">➤</button>
+        <div class="disclaimer">AI can make mistakes. Verify important information from the original documents.</div>
+      </form>
+    </section>
+  </main>
+  <script src="chat.js"></script>
+</body>
+</html>
