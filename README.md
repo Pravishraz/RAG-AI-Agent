@@ -1,4 +1,4 @@
-# BugSlayer AI — RAG AI Agent
+# BugSlayer AI — RAG Chatbot
 
 A beginner-friendly Node.js chatbot that can answer general questions and answer questions using uploaded PDF, TXT, and DOCX documents.
 
@@ -24,9 +24,12 @@ A beginner-friendly Node.js chatbot that can answer general questions and answer
 6. Open `.env` and replace the placeholder with your own key:
 
    ```env
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-3.5-flash-lite
-PORT=3000
+   GEMINI_API_KEY=your_gemini_api_key_here
+   GEMINI_MODEL=gemini-3.5-flash-lite
+   PORT=3000
+   ```
+
+   Do not share your API key or upload `.env` publicly.
 
 7. Start the server:
 
