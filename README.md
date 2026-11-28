@@ -25,7 +25,7 @@ A beginner-friendly Node.js chatbot that can answer general questions and answer
 
    ```env
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-3.8-flash
+GEMINI_MODEL=gemini-3.5-flash-lite
 PORT=3000
 
 7. Start the server:
